@@ -21,7 +21,7 @@
 
 **怎么用它搞钱**：提示词优化服务 / 教学 / 卖 prompt 资产包。
 
-**来源**：[linshenkx/prompt-optimizer](https://github.com/linshenkx/prompt-optimizer) · ⭐42501 · 更新于 2026-11-26
+**来源**：[linshenkx/prompt-optimizer](https://github.com/linshenkx/prompt-optimizer) · ⭐43376 · 更新于 2026-12-09
 
 ### PromptEnhancer
 
@@ -34,7 +34,7 @@
 
 **怎么用它搞钱**：分镜 / 关键帧代做服务 / 技术教学。
 
-**来源**：[Hunyuan-PromptEnhancer/PromptEnhancer](https://github.com/Hunyuan-PromptEnhancer/PromptEnhancer) · ⭐3809 · 更新于 2026-11-23
+**来源**：[Hunyuan-PromptEnhancer/PromptEnhancer](https://github.com/Hunyuan-PromptEnhancer/PromptEnhancer) · ⭐3816 · 更新于 2026-12-08
 
 ### seedance2-skill
 
@@ -47,7 +47,7 @@
 
 **怎么用它搞钱**：即梦商单 / 教学。
 
-**来源**：[dexhunter/seedance2-skill](https://github.com/dexhunter/seedance2-skill) · ⭐4581 · 更新于 2026-11-25
+**来源**：[dexhunter/seedance2-skill](https://github.com/dexhunter/seedance2-skill) · ⭐4659 · 更新于 2026-12-09
 
 ### IMGPrompt
 
@@ -60,7 +60,7 @@
 
 **怎么用它搞钱**：提示词代写 / 教学。
 
-**来源**：[rockbenben/img-prompt](https://github.com/rockbenben/img-prompt) · ⭐375 · 更新于 2026-11-24
+**来源**：[rockbenben/img-prompt](https://github.com/rockbenben/img-prompt) · ⭐378 · 更新于 2026-12-03
 
 ### Awesome Seedance 2.5 Prompts + Skill
 
@@ -73,7 +73,7 @@
 
 **怎么用它搞钱**：即梦商单。
 
-**来源**：[AtlasCloudAI/awesome-seedance-2.5-prompts-skills](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills) · ⭐275 · 更新于 2026-11-23
+**来源**：[AtlasCloudAI/awesome-seedance-2.5-prompts-skills](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills) · ⭐282 · 更新于 2026-12-08
 
 ### AI Video Generator — Claude Skill
 
@@ -86,7 +86,7 @@
 
 **怎么用它搞钱**：短视频商单 / 教学（钩子工程 + 平台适配是差异化卖点）。
 
-**来源**：[rediumvex/ai-video-generator-claude](https://github.com/rediumvex/ai-video-generator-claude) · ⭐496 · 更新于 2026-11-24
+**来源**：[rediumvex/ai-video-generator-claude](https://github.com/rediumvex/ai-video-generator-claude) · ⭐522 · 更新于 2026-12-09
 
 ### 真实视频提示词 skill
 
@@ -99,7 +99,7 @@
 
 **怎么用它搞钱**：真实感短视频商单 / 教学。
 
-**来源**：[zhouwei713/seedance-prompt](https://github.com/zhouwei713/seedance-prompt) · ⭐345 · 更新于 2026-11-25
+**来源**：[zhouwei713/seedance-prompt](https://github.com/zhouwei713/seedance-prompt) · ⭐349 · 更新于 2026-12-07
 
 ### Cinematic Video Prompt Skill
 
@@ -112,7 +112,7 @@
 
 **怎么用它搞钱**：提示词代写 / 教学（词库 + 公式是硬通货）。
 
-**来源**：[Rylaispirit/cinematic-video-prompt-skill](https://github.com/Rylaispirit/cinematic-video-prompt-skill) · ⭐208 · 更新于 2026-11-25
+**来源**：[Rylaispirit/cinematic-video-prompt-skill](https://github.com/Rylaispirit/cinematic-video-prompt-skill) · ⭐236 · 更新于 2026-12-09
 
 ### Vibe Creating
 
@@ -125,7 +125,7 @@
 
 **怎么用它搞钱**：创意型商单 / 教学（ByteDance 方法论是差异化卖点）。
 
-**来源**：[Alisa0808/vibe-creating-skill](https://github.com/Alisa0808/vibe-creating-skill) · ⭐168 · 更新于 2026-11-25
+**来源**：[Alisa0808/vibe-creating-skill](https://github.com/Alisa0808/vibe-creating-skill) · ⭐170 · 更新于 2026-12-08
 
 ### Cinematic Video Prompt Engineer
 
@@ -138,7 +138,7 @@
 
 **怎么用它搞钱**：短剧商单 / 剧本转提示词代做服务。
 
-**来源**：[CyberJ0605/cinematic-video-prompt-engineer-skill](https://github.com/CyberJ0605/cinematic-video-prompt-engineer-skill) · ⭐155 · 更新于 2026-11-24
+**来源**：[CyberJ0605/cinematic-video-prompt-engineer-skill](https://github.com/CyberJ0605/cinematic-video-prompt-engineer-skill) · ⭐160 · 更新于 2026-12-05
 
 ### Kling AI Prompt Generator
 
@@ -164,7 +164,7 @@
 
 **怎么用它搞钱**：多模型商单 / 角色一致性代做 / 教学。
 
-**来源**：[Square-Zero-Labs/video-prompting-skill](https://github.com/Square-Zero-Labs/video-prompting-skill) · ⭐199 · Apache-2.0 · 更新于 2026-11-23
+**来源**：[Square-Zero-Labs/video-prompting-skill](https://github.com/Square-Zero-Labs/video-prompting-skill) · ⭐201 · Apache-2.0 · 更新于 2026-12-05
 
 ### FPV 运镜导演 skill
 
@@ -203,7 +203,7 @@
 
 **怎么用它搞钱**：短剧商单 / 表演指导式提示词教学。
 
-**来源**：[zhouwei713/facial-expression-prompting](https://github.com/zhouwei713/facial-expression-prompting) · ⭐47 · MIT · 更新于 2026-11-25
+**来源**：[zhouwei713/facial-expression-prompting](https://github.com/zhouwei713/facial-expression-prompting) · ⭐52 · MIT · 更新于 2026-12-06
 
 ### AI Video Prompt 模板库
 
@@ -229,7 +229,7 @@
 
 **怎么用它搞钱**：风格化科普视频商单 / 品牌视觉包代做。
 
-**来源**：[AuroraBarista/vox-style-ai-video-prompts](https://github.com/AuroraBarista/vox-style-ai-video-prompts) · ⭐27 · CC BY 4.0 · 更新于 2026-11-21
+**来源**：[AuroraBarista/vox-style-ai-video-prompts](https://github.com/AuroraBarista/vox-style-ai-video-prompts) · ⭐29 · CC BY 4.0 · 更新于 2026-12-07
 
 ### @yoney1223 电影感短片三场景提示词模板
 
@@ -645,7 +645,7 @@
 
 **怎么用它搞钱**：漫剧代做 / SKILL 落地服务（一句话出全套是接单卖点，未实测题材先跑一集验证再接单）。
 
-**来源**：[@jackzhang123vip](https://x.com/jackzhang123vip/status/2116494665147130256) · 2026-10-31；[zhanghao123vip/ai-manju-skills](https://github.com/zhanghao123vip/ai-manju-skills) · ⭐1041 · MIT · 创建于 2026-10-31，2026-11-26 实测 1041★
+**来源**：[@jackzhang123vip](https://x.com/jackzhang123vip/status/2116494665147130256) · 2026-10-31；[zhanghao123vip/ai-manju-skills](https://github.com/zhanghao123vip/ai-manju-skills) · ⭐1133 · MIT · 创建于 2026-10-31，2026-11-26 实测 1041★
 
 ### @wy_ones AI 短剧对白盲听核对法：别把台词提前写进提示词
 
@@ -671,7 +671,7 @@
 
 **怎么用它搞钱**：即梦商单 / 提示词代写 / 教学（10 项能力一次覆盖是接单卖点）。
 
-**来源**：[songguoxs/seedance-prompt-skill](https://github.com/songguoxs/seedance-prompt-skill) · ⭐3031 · README 自述 MIT（仓库未识别 LICENSE 文件，已注明） · 更新于 2026-11-25
+**来源**：[songguoxs/seedance-prompt-skill](https://github.com/songguoxs/seedance-prompt-skill) · ⭐3058 · README 自述 MIT（仓库未识别 LICENSE 文件，已注明） · 更新于 2026-12-08
 
 ### Ecom Video → Seedance Prompt（带货爆款视频反推 Skill）
 
@@ -684,7 +684,7 @@
 
 **怎么用它搞钱**：带货爆款复刻代做 / 投放素材代做（拆解一次、三版复用是成本优势）。
 
-**来源**：[liangdabiao/ecom-video-seedance-prompt](https://github.com/liangdabiao/ecom-video-seedance-prompt) · ⭐137 · 暂无 LICENSE（已注明） · 更新于 2026-11-24
+**来源**：[liangdabiao/ecom-video-seedance-prompt](https://github.com/liangdabiao/ecom-video-seedance-prompt) · ⭐142 · 暂无 LICENSE（已注明） · 更新于 2026-12-05
 
 ### Awesome Seedance 2.0 Prompts（HuyLe82US）
 
@@ -697,7 +697,7 @@
 
 **怎么用它搞钱**：提示词教学 / 模板包销售（带成片验证的提示词是可卖的资产）。
 
-**来源**：[HuyLe82US/awesome-seedance-prompts](https://github.com/HuyLe82US/awesome-seedance-prompts) · ⭐73 · CC BY 4.0 · 更新于 2026-11-16
+**来源**：[HuyLe82US/awesome-seedance-prompts](https://github.com/HuyLe82US/awesome-seedance-prompts) · ⭐74 · CC BY 4.0 · 更新于 2026-11-27
 
 ### Video Prompt Reverse（LunarXuan）
 
@@ -710,7 +710,7 @@
 
 **怎么用它搞钱**：爆款拆解服务 / 分镜代写（拆解是复刻接单的第一步）。
 
-**来源**：[LunarXuan/video-prompt-reverse](https://github.com/LunarXuan/video-prompt-reverse) · ⭐74 · 暂无 LICENSE（已注明） · 更新于 2026-11-25
+**来源**：[LunarXuan/video-prompt-reverse](https://github.com/LunarXuan/video-prompt-reverse) · ⭐113 · 暂无 LICENSE（已注明） · 更新于 2026-12-09
 
 ### Reverse Video Prompt（zhengzhentao86，带货反推 + 迭代诊断）
 
@@ -723,7 +723,7 @@
 
 **怎么用它搞钱**：带货复刻代做 / 投放素材迭代服务（"生成失败能定位到哪一句"是复购点）。
 
-**来源**：[zhengzhentao86/reverse-video-prompt](https://github.com/zhengzhentao86/reverse-video-prompt) · ⭐63 · MIT · 更新于 2026-11-12
+**来源**：[zhengzhentao86/reverse-video-prompt](https://github.com/zhengzhentao86/reverse-video-prompt) · ⭐65 · MIT · 更新于 2026-12-02
 
 ### Awesome Seedance Prompts（marsoyang1，中文案例库）
 
@@ -749,7 +749,7 @@
 
 **怎么用它搞钱**：Seedance 复刻代做 / 提示词教学（原生格式是差异化卖点）。
 
-**来源**：[coolxxxx/video-prompt-reverse-engineer](https://github.com/coolxxxx/video-prompt-reverse-engineer) · ⭐40 · MIT · 更新于 2026-11-25
+**来源**：[coolxxxx/video-prompt-reverse-engineer](https://github.com/coolxxxx/video-prompt-reverse-engineer) · ⭐47 · MIT · 更新于 2026-12-06
 
 ### Seedance 提示词库（FizzEat，中文分类 + 复测结论）
 
@@ -762,7 +762,7 @@
 
 **怎么用它搞钱**：提示词教学 / 模板包销售（带复测结论的提示词更敢卖）。
 
-**来源**：[FizzEat/seedance-prompts-zh](https://github.com/FizzEat/seedance-prompts-zh) · ⭐25 · 分类整理 CC BY 4.0、脚本 MIT · 更新于 2026-11-18
+**来源**：[FizzEat/seedance-prompts-zh](https://github.com/FizzEat/seedance-prompts-zh) · ⭐27 · 分类整理 CC BY 4.0、脚本 MIT · 更新于 2026-12-04
 
 ### Muse Video Prompt Skill（masonmosen，Muse 内置视频实战闭环）
 
@@ -775,7 +775,7 @@
 
 **怎么用它搞钱**：Muse 视频代做 / 提示词教学（"写完直接生成、拼接、验证"一条龙是卖点）。
 
-**来源**：[masonmosen/muse-video-prompt-skill](https://github.com/masonmosen/muse-video-prompt-skill) · ⭐284 · MIT · 更新于 2026-11-26
+**来源**：[masonmosen/muse-video-prompt-skill](https://github.com/masonmosen/muse-video-prompt-skill) · ⭐685 · MIT · 更新于 2026-12-09
 
 ### H3 + Seedance 双版提示词 Skill（EVZheng-Lab）
 
@@ -788,7 +788,7 @@
 
 **怎么用它搞钱**：双模型商单 / 导演思维教学（"一句话、两版提示词、直接对照"是接单卖点）。
 
-**来源**：[EVZheng-Lab/h3-seedance-prompt](https://github.com/EVZheng-Lab/h3-seedance-prompt) · ⭐25 · 暂无 LICENSE（已注明） · 更新于 2026-11-21
+**来源**：[EVZheng-Lab/h3-seedance-prompt](https://github.com/EVZheng-Lab/h3-seedance-prompt) · ⭐26 · 暂无 LICENSE（已注明） · 更新于 2026-12-08
 
 ### Seedance 提示词生成器（shyman159，12 条生产铁律 + 17 模板）
 
@@ -814,7 +814,7 @@
 
 **怎么用它搞钱**：带货脚本代做 / 商家引流视频代做（"给最低输入、出可直接生成的脚本"是接单卖点）。
 
-**来源**：[11Yuxuanyang/seedance-viral-forge](https://github.com/11Yuxuanyang/seedance-viral-forge) · ⭐22 · MIT · 更新于 2026-11-22
+**来源**：[11Yuxuanyang/seedance-viral-forge](https://github.com/11Yuxuanyang/seedance-viral-forge) · ⭐23 · MIT · 更新于 2026-11-30
 
 ### Seedance Skill（robonuggets，液态玻璃动态图形）
 
@@ -827,7 +827,7 @@
 
 **怎么用它搞钱**：产品宣传片商单（"截图进、成片出"是接单卖点）。
 
-**来源**：[robonuggets/seedance-skill](https://github.com/robonuggets/seedance-skill) · ⭐112 · 暂无 LICENSE（已注明） · 更新于 2026-11-24
+**来源**：[robonuggets/seedance-skill](https://github.com/robonuggets/seedance-skill) · ⭐113 · 暂无 LICENSE（已注明） · 更新于 2026-12-02
 
 ### Seedance.skill 白模驱动视频工作台（alchaincyf）
 
@@ -840,7 +840,7 @@
 
 **怎么用它搞钱**：运镜精确控制商单 / 白模工作流教学。
 
-**来源**：[alchaincyf/seedance-skill](https://github.com/alchaincyf/seedance-skill) · ⭐71 · MIT · 更新于 2026-11-24
+**来源**：[alchaincyf/seedance-skill](https://github.com/alchaincyf/seedance-skill) · ⭐78 · MIT · 更新于 2026-12-08
 
 ### Seedance Skills 导演级提示词 OS（LeoYeAI，28 个 skill）
 
@@ -853,7 +853,7 @@
 
 **怎么用它搞钱**：导演级提示词服务 / 商单（"28 个 skill 一套 OS"是接单卖点）。
 
-**来源**：[LeoYeAI/seedance-skills](https://github.com/LeoYeAI/seedance-skills) · ⭐55 · MIT · 更新于 2026-11-25
+**来源**：[LeoYeAI/seedance-skills](https://github.com/LeoYeAI/seedance-skills) · ⭐68 · MIT · 更新于 2026-12-07
 
 ### PromptLab 图片/视频反推提示词（gracech0322-cmd，Chrome 插件）
 
@@ -867,6 +867,111 @@
 **怎么用它搞钱**：提示词反推代做 / 教学（"本地视频进、提示词出"是卖点）。
 
 **来源**：[gracech0322-cmd/promptlab-image-video-to-prompt](https://github.com/gracech0322-cmd/promptlab-image-video-to-prompt) · ⭐58 · MIT · 更新于 2026-11-19
+
+
+### Vox Director（Alisa0808，一句话出 Vox 风纸拼贴科普视频）
+
+**核心提炼**
+- 解决什么问题：一句话选题到成片之间隔着脚本、分镜、配音、剪辑一整条链——缺一个"给主题、直接出 MP4"的 Agent Skill。
+- 核心用法（6 步）：1) 写 beats.json 定叙事弧（GATE 1：人工批 beat map）；2) 同一 beat 渲 3–4 个主题做风格 bake-off（GATE 2：人工挑外观）；3) 每 beat 出一张拼贴海报关键帧（nano-banana-2）；4) 海报变动起来（gemini-omni-flash i2v，局部拼装可用本地逐帧引擎）；5) 旁白（xai/tts）+ BGM（minimax/music）；6) ffmpeg 拼接、压音乐、烧字幕出 MP4。另有 A-roll（口播视频重风格化）、C-roll（单张照片抠贴纸）、Host（数字主持人）三种输入模式。
+- 什么时候用 / 常见坑：做科普解说/品牌广告/历史讲解类 Vox 风视频时用；需 Atlas Cloud API + 本地 ffmpeg；拼贴感生在图片那一步，海报不够丰富下游救不回来。
+
+**适用场景**：科普解说、品牌广告、知识类视频团队。
+
+**怎么用它搞钱**：Vox 风科普视频代做 / 品牌解说片商单（"一句话出成片"是接单卖点）。
+
+**来源**：[Alisa0808/vox-director](https://github.com/Alisa0808/vox-director) · ⭐3494 · MIT · 更新于 2026-12-09
+
+### MiniMax H3 Prompt Agent Skill（benjiyaya，Hermes 五模式 H3 提示词）
+
+**核心提炼**
+- 解决什么问题：H3 提示词格式死板（Ref2VA 六段式/多段式时间轴），手写容易错格式、漏维度——缺一个"贴素材 + 一句话、直接出合规 H3 提示词"的 skill。
+- 核心用法（3 步）：1) 把 skill 文件夹拷进 Hermes skills 目录（Claude/Codex 等可直接当 system context 加载）；2) 贴图片/视频/音频 + 一句话讲创意，skill 自动识别 H3 模式（Ref2VA/T2VA/I2VA/FL2VA/L2VA）；3) 按 7 个电影维度润色（机位身份/视觉质感/节奏弧线/角色细节/空间地理/连续性/声音设计），输出可直接粘贴的 H3 格式（时间戳 MM:SS.mmm 严格递增、每镜一个主动作、对话用 <d> 标签原样保留）。
+- 什么时候用 / 常见坑：做 H3 视频开工前先装；Ref2VA 六段式（subject_definitions/summary/retention_analysis/detailed_description/overall_soundscape/non_diegetic_music）是重点；格式规范来自 MiniMax 官方 H3-Context-IR 文档。
+
+**适用场景**：MiniMax H3 用户、Hermes/Claude/Codex 做视频的创作者。
+
+**怎么用它搞钱**：H3 视频商单 / 提示词代写（五模式自动路由是卖点）。
+
+**来源**：[benjiyaya/Minimax-H3-Prompt-AgentSkill](https://github.com/benjiyaya/Minimax-H3-Prompt-AgentSkill) · ⭐171 · README 自述 MIT（仓库未识别 LICENSE 文件，已注明） · 更新于 2026-12-05
+
+### Video2Seedance（MapleShaw，参考视频拆成 Seedance 提示词 + 可视化报告）
+
+**核心提炼**
+- 解决什么问题：刷到一条好视频想复刻，只会凭感觉抄——缺一个"视频进、Seedance 提示词 + 对账报告出"的拆解工具。
+- 核心用法（3 步）：1) 输入一条参考视频（需 Gemini/ZenMux key + ffmpeg）；2) 输出结构化分析 analysis.json + 可直接粘贴的 A/B/C 三版提示词 prompts.md；3) 附一个可离线打开的交互式可视化报告 report.html（片长/镜头/运动量/钩子摘要、切点与节拍时间轴、每段提示词一键复制），多 case 可汇总成案例总览 index.html。
+- 什么时候用 / 常见坑：复刻参考视频、学爆款提示词写法时用；仓库自带完整示例 case（暖金双人近吻三镜），无 key 也能打开看效果；目标模型为 Seedance 2.0。
+
+**适用场景**：做视频复刻、爆款拆解、Seedance 用户。
+
+**怎么用它搞钱**：爆款视频反推代做 / 提示词教学（"视频进、三版提示词出"是卖点）。
+
+**来源**：[MapleShaw/video2seedance](https://github.com/MapleShaw/video2seedance) · ⭐137 · AGPL-3.0 · 更新于 2026-12-08
+
+### Awesome MiniMax H3 Prompts（AtlasCloudAI，官方 showcase 103+ 条 + 七步写法指南）
+
+**核心提炼**
+- 解决什么问题：H3 刚出，提示词没范式可抄——缺一份"每条带真实成片、带官方出处"的精选库 + 写法指南。
+- 核心用法（3 步）：1) 按分类找（品牌片/动态图形/叙事/电商/游戏/工业），每条附真实生成预览；2) 按七步写法指南套（参考绑定 → 可观察动作 → 空间关系 → 机位与剪辑 → 视觉风格 → 音频 → 约束条件）；3) 复制提示词，按需改时长/画幅/风格。103+ 条，中英日韩等 20 种语言版本。
+- 什么时候用 / 常见坑：找经过验证的 H3 提示词范式时当"带成片的词典"查；提示词为官方 showcase 征集、CC BY 4.0，商用前看原帖授权说明；H3 规格：4–15 秒、24fps、原生立体声，参考上限 9 图/3 视频/3 音频。
+
+**适用场景**：MiniMax H3 用户、找验证过提示词范式的创作者。
+
+**怎么用它搞钱**：H3 视频教学 / 提示词模板包销售（带成片验证的提示词是可卖的资产）。
+
+**来源**：[AtlasCloudAI/awesome-minimax-h3-prompts](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts) · ⭐80 · README 自述 CC BY 4.0（仓库未识别 LICENSE 文件，已注明） · 更新于 2026-12-09
+
+### Awesome MiniMax H3 Prompts（xianyu110，274 条：202 条作者原稿 + 72 条重建）
+
+**核心提炼**
+- 解决什么问题：另一份独立收集的 H3 提示词库——274 条，比官方 showcase 库更大，且明确区分"作者原稿"与"视觉模型重建"。
+- 核心用法（3 步）：1) 在 prompts/GALLERY.md 或 tryminimax.asia 画廊按题材浏览（每条附成片与原作者出处）；2) 作者原稿（202 条）直接复制用，重建版（72 条，用视觉模型采样 8 帧反推）只当写法参考——重建版恢复不了负面约束、精确对白与参考图工作流，每条都标了 reconstructed；3) 最长一条 6,602 字符（逐秒分镜 + 逐字文本 + 解剖锁定 + 焦段 + 帧精确音频表），可当长提示词写法范本。
+- 什么时候用 / 常见坑：找 H3 长提示词写法、按题材抄范式时用；库内 153 条自采自 X，其余来自同名合集；H3 规格同上（4–15 秒、24fps、原生立体声）。
+
+**适用场景**：MiniMax H3 用户、研究长提示词写法的创作者。
+
+**怎么用它搞钱**：H3 提示词教学 / 长提示词代写（"202 条作者原稿带出处"是卖点）。
+
+**来源**：[xianyu110/awesome-minimax-h3-prompts](https://github.com/xianyu110/awesome-minimax-h3-prompts) · ⭐75 · MIT · 更新于 2026-12-05
+
+### MiniMax H3 Video Prompt Skill（penposs，能力路由 + 语义复核 + 官方规则校验）
+
+**核心提炼**
+- 解决什么问题：H3 有五种能力路径（文生/首帧/尾帧/首尾帧/多参考），选错路径、素材职责打架、提示词超限，生成直接翻车——缺一个"先路由、再生成、最后校验"的 skill。
+- 核心用法（3 步）：1) `npx skills add penposs/minimax-h3-video-prompt` 装到 Codex/Claude Code；2) 给需求 + 图片/视频/音频素材，skill 走"原子需求清单 → H3 能力路由 → 素材职责分配 → 生成完整提示词 → 语义复核 → 官方限制校验"七步链（只交付最终提示词，不展示内部推理）；3) 可用本地校验脚本 validate_h3_prompt.py 再查一遍机械限制（时长 4–15 秒、提示词 ≤7000 字符、参考图 ≤9 张、视频/音频各 ≤3 段合计 ≤15 秒、图片 + 视频 + 音频合计 ≤12 个文件、音频不能单独作参考）。
+- 什么时候用 / 常见坑：H3 商单/广告/产品演示开工前用；保留参考视频拍法、只换人物/产品/场景/品牌视觉是它的拿手用法；模型规则更新时改 references/official-rules.md 即可。
+
+**适用场景**：MiniMax H3 商用用户、品牌影视/电商产品演示团队。
+
+**怎么用它搞钱**：H3 品牌广告代做 / 产品演示视频商单（"路由 + 复核 + 校验"三道关是接单卖点）。
+
+**来源**：[penposs/minimax-h3-video-prompt](https://github.com/penposs/minimax-h3-video-prompt) · ⭐69 · MIT · 更新于 2026-11-10
+
+### H3 Prompt Studio（lololerigolo60，本地桌面端 H3 提示词生成器）
+
+**核心提炼**
+- 解决什么问题：H3 提示词格式太死板，手写累、还容易错——缺一个"填表单、本地大模型直接出合规 H3 提示词"的桌面工具，且不想把素材发给云端。
+- 核心用法（3 步）：1) `pip install customtkinter requests` + 本地跑 Ollama/LM Studio/llama.cpp（建议 14B+ 对话模型 + qwen2.5vl 视觉模型），`python main.py` 启动；2) 五种模式填表单（文生/首帧/首尾帧/尾帧/多参考），或用 Story → Sequences 页（参考图库 → 故事 → 自动拆 N 段、每段出一条 Ref2VA 提示词，带截断 JSON 修复与参考 reconciliation）；3) 导出提示词到剪贴板或 .txt，喂给 ComfyUI 的 H3 节点。
+- 什么时候用 / 常见坑：本机做 H3、不想上传素材时用；只出提示词文本、不直接生成视频；小模型（<7B）容易截断/格式错，内置修复机制只能部分兜底。
+
+**适用场景**：本地化 H3 用户、有隐私顾虑的创作者。
+
+**怎么用它搞钱**：H3 本地化工作流教学 / 提示词代做（"全程本地、素材不出机"是卖点）。
+
+**来源**：[lololerigolo60/Minimax-H3-prompt-studio](https://github.com/lololerigolo60/Minimax-H3-prompt-studio) · ⭐29 · 暂无 LICENSE（已注明） · 更新于 2026-11-19
+
+### Susan-AI 视频提示词 Skill（Susanzz101，即梦/Seedance 带货向提示词智能体）
+
+**核心提炼**
+- 解决什么问题：即梦/Seedance 带货视频提示词要同时管分镜、镜头语言、音效与多段衔接，手写容易漏——缺一个"报产品 + 场景、直接出带货提示词"的 skill。
+- 核心用法（3 步）：1) `npx -y skills add Susanzz101/Susan-AI-Video-Prompt-skill -g --all` 装到 Codex/Claude Code/Cursor 等；2) 报产品、人物、场景、时长、风格，skill 自动判断类型（沉浸式吃播/服装展示/口播带货/产品演示/剧情短剧/视频反推复刻）；3) 按秒级时间码输出：镜头语言/动作/情绪/环境光影/音效分层，单段 ≤15 秒、多段自动考虑衔接一致性。
+- 什么时候用 / 常见坑：做即梦/Seedance 带货、吃播、口播演示时用；三层规则（L1 铁律/L2 默认值/类型规则）兜底格式；沉浸式默认无台词无 BGM、食品类强化咀嚼声。
+
+**适用场景**：即梦/Seedance 带货团队、电商内容团队。
+
+**怎么用它搞钱**：带货视频提示词代做 / 电商内容代运营（"吃播/口播/短剧全类型覆盖"是卖点）。
+
+**来源**：[Susanzz101/Susan-AI-Video-Prompt-skill](https://github.com/Susanzz101/Susan-AI-Video-Prompt-skill) · ⭐26 · MIT · 更新于 2026-12-06
 
 ### @swordBluesy Runway 时装走秀：首帧五标准 + 提示词只写三件事
 
@@ -2064,6 +2169,369 @@
 
 **来源**：Article [@Zizaiaiai](https://x.com/Zizaiaiai/status/2125940954653979111) · 2026-11-26
 
+### @zuohai 超级英雄人生模拟动画频道四件套提示词：角色身份证＋选题公式＋剧本＋分镜
+
+**核心提炼**
+- 解决什么问题：不露脸英文 YouTube"沉浸式人生模拟"动画频道（超级英雄/反派/怪兽/神话人物的人生经历）从 0 到 1 缺一套可复用的提示词系统——四件套一次给齐。
+- 干货要点：1) 角色设定提示词：给每个角色建"视觉身份证"（面部/发型/服装/配饰/体型/标志性动作），同一角色在不同年龄、不同场景下保持一致，输出格式为角色名 + 视觉描述 + 性格标签 + 标志性台词；2) 选题公式："如果你是【角色】，你会如何度过【人生阶段】？"，一次生成 10 个选题，每个含英文标题、一句话梗概、情绪爆点、视觉冲击点；3) 剧本提示词：8–12 分钟英文剧本、第二人称"你"讲述，开场 30 秒必须有钩子、每 2 分钟一个情绪转折、结尾留悬念、台词口语化适合配音；4) 分镜提示词：按英文剧本 + 角色参考图拆分镜，每个镜头 3–8 秒，含画面描述、角色动作、镜头运动、光线、色彩，输出格式为镜头号 + 时间轴 + 英文提示词 + 英文负面提示词（no extra fingers, no distorted face, no blurry, no low quality）。
+- 什么时候用 / 常见坑：做"人生模拟"类不露脸动画频道时整套套用；四件套为评论区来源，系列另有商业故事版（见 @daodao166888 条）与历史叙事版。
+
+**适用场景**：不露脸动画频道、人生模拟题材创作者。
+
+**怎么用它搞钱**：人生模拟频道代运营 / 四件套提示词包销售。
+
+**来源**：[@zuohai](https://x.com/zuohai/status/2128104207387705621) · 2026-12-02
+
+### @daodao166888 商业故事版分镜提示词：剧本拆 3–8 秒镜头＋历史准确性＋动静分流
+
+**核心提炼**
+- 解决什么问题：同系列四件套之④的商业故事变体——商业知识可视化动画的分镜提示词怎么写。
+- 干货要点：1) 每个镜头 3–8 秒、16:9、24fps，含镜头号、时间码、画面描述、角色动作、镜头运动、光线、色彩；2) 输出格式：Shot # + Timecode + 英文提示词 + 英文负面提示词（no extra fingers, no distorted face, no blurry, no low quality, no text, no watermark）；3) 历史准确性：服装、道具、场景必须对得上年代（例：可口可乐 1886、英伟达 1993）；4) 动静分流：对白多的场景用静态图 + Ken Burns 效果，动作场景才用 AI 视频。
+- 什么时候用 / 常见坑：做商业故事/知识可视化动画时套用；与 @zuohai 超级英雄版同系列不同变体，不重复。
+
+**适用场景**：商业故事、知识可视化动画创作者。
+
+**怎么用它搞钱**：商业知识动画代做 / 分镜提示词包销售。
+
+**来源**：[@daodao166888](https://x.com/daodao166888/status/2128491734762147983) · 2026-12-03
+
+### @Moneychin1990 Kling 4.0 夜景地铁完整提示词：35mm 胶片质感＋荧光灯管唯一光源
+
+**核心提炼**
+- 解决什么问题：夜景地铁这类"脏街质感"镜头怎么写提示词才不塑料——一条完整提示词给范本。
+- 干货要点：1) 质感锚：35mm 胶片、轻微颗粒、变形宽银幕实拍光斑、所有身体与衣物严格遵守重量与惯性、不变形、不漂浮、每次撞击带自然手持晃动；2) 光线唯一来源：只有荧光灯管与驶过的列车灯光，不完美的照明；3) 五段分镜：[0-2s] 车厢内景黄雨衣男子站立；[2-8s] 列车启动、男子抓扶手；[8-16s] 穿隧道、灯光闪烁；[16-23s] 男子看窗外、雨水滑落；[23-30s] 列车到站下车定格；4) 声音：环境音为主，无音乐、无字幕；5) 关键元素：黄色雨衣与荧光灯管是整条提示词的锚。
+- 什么时候用 / 常见坑：写夜景、雨夜、地铁等"脏街写实"镜头时套用；提示词为评论区来源。
+
+**适用场景**：Kling 4.0 用户、夜景写实短片创作者。
+
+**怎么用它搞钱**：夜景短片商单 / Kling 提示词代做。
+
+**来源**：[@Moneychin1990](https://x.com/Moneychin1990/status/2128616129199546580) · 2026-12-04
+
+### @lucky_Beamer Flow/Gemini Omni 五段式提示词：先锁角色再锁场景，灯光一行最管用
+
+**核心提炼**
+- 解决什么问题：Flow 新引擎换成 Gemini Omni 之后提示词怎么写——五段式结构 + 两条铁律。
+- 干货要点：1) 提示词分五段：构图 + 运动 / 风格 / 灯光 / 场景 / 动作；2) 灯光一行比其他任何一行都管用；3) 顺序铁律：先锁角色、再锁场景、然后才是镜头；4) 冷知识：Flow 里生图不花积分。
+- 什么时候用 / 常见坑：用 Flow/Gemini Omni 做视频时套用；该帖为回复帖、系列第 2 条。
+
+**适用场景**：Flow/Gemini Omni 用户。
+
+**怎么用它搞钱**：Flow 提示词教学 / 代做（"五段式"是卖点）。
+
+**来源**：[@lucky_Beamer](https://x.com/lucky_Beamer/status/2128756652056949080) · 2026-12-04
+
+### @SerJArt7trp Seedance 2.5《Fury Awakens》维京 30 秒完整提示词：四焦段体系＋巨人三件套
+
+**核心提炼**
+- 解决什么问题：30 秒黑暗北欧奇幻动作戏怎么写完整提示词——角色/武器连续性 + 四焦段体系 + 逐镜时间轴一次给齐。
+- 干货要点：1) 总控：30 秒、竖屏 9:16、24fps、电影级写实，维京战士单膝跪在战场、左肩中箭，30 秒内从勉强撑住到最后一记劈砍、蓝白光芒灌满画面；2) 角色与武器连续性：同一维京战士、同一战斧全程不变（宽铁刃、上缘缺口、深色木柄、斧头后部三枚符文），红番茄酱血迹拔箭后仍可见；三巨人各高两倍，分别持铁环木棒、圆木盾、白兽皮 + 巨锤；3) 四焦段体系：25mm 低广角建立场面、35mm 中景主动作、50mm 特写触感细节、75mm 长焦面部特写，ARRI ALEXA 35 + Master Prime 质感、180° 快门、两处 96fps 插帧（木棒碎裂、最后一劈）；4) 光线：冷蓝月光 + 暖橙火光对比，闪电每闪一次照亮全场、雨水与水洼反光；5) 逐镜时间轴 0:00–0:30（跪地特写 → 拔箭 → 握斧 → 闪电劈中斧头 → 战斗蒙太奇 → 慢动作回眸 → 定格），鼓点卡点、金属碰撞声，无对白、无旁白、无字幕；6) 连续性规则：同一角色、同一武器、同一战场、同一光线，前半段维京自左向右移动、巨人迎面而来，银幕方向不乱。
+- 什么时候用 / 常见坑：写奇幻动作、长战斗戏时套用；该帖标注付费合作（@makeugc），提示词本体完整可用。
+
+**适用场景**：奇幻动作、Seedance 2.5 用户。
+
+**怎么用它搞钱**：奇幻动作短片商单 / 长提示词代做。
+
+**来源**：[@SerJArt7trp](https://x.com/SerJArt7trp/status/2128949951015133461) · 2026-12-05
+
+### @Adam38363368936 三图舞蹈换装：人物＋动作＋服装三张参考图，边跳舞边换装
+
+**核心提炼**
+- 解决什么问题：舞蹈号和穿搭号能不能打通——三张参考图实现真人边跳舞边换装，不用真人动捕、不用舞蹈参考视频。
+- 干货要点：1) 公式：人物参考图 + 热舞动作图 + 服装参考图 = 真人舞蹈换装视频；2) 三者独立控制：人物、编舞、穿搭各由一张图定；3) 前两次测试只用两张图已能生成真人跳舞视频，加第三张服装图即实现换装；4) 音乐通过提示词指定。
+- 什么时候用 / 常见坑：做舞蹈/穿搭号时套用；完整制作过程称放在评论区，本次未展开核验。
+
+**适用场景**：舞蹈号、穿搭号创作者。
+
+**怎么用它搞钱**：舞蹈换装视频代做 / 穿搭号内容代运营。
+
+**来源**：[@Adam38363368936](https://x.com/Adam38363368936/status/2129426417423417643) · 2026-12-06
+
+### @yangleiocx3 AI 做视频保姆级手册：五条路线＋短长两套提示词公式＋20 个坑（Article）
+
+**核心提炼**
+- 解决什么问题：AI 做视频从 0 到 1 的全套方法论——五条路线、12 模型选型、12 步工作流、提示词公式、六个模板、20 个坑、7 天上手计划，一篇讲透。
+- 干货要点：1) 五条路线：文生视频 / 图生视频（首帧锁定）/ 视频生视频（参考视频驱动）/ 白模驱动（Blender 白模 + AI 重绘）/ 代码生成视频（Claude Code + HTML/CSS/JS）；2) 预算公式：单条成本 = 时长 × 单价（例：HappyWan 720p $0.05/秒），附 12 模型选型表（Sora、Veo 3.1、Kling 2.5、Seedance 2.5、即梦、Wan 3.0、Runway Gen-4.5 等的时长/画质/价格/适用场景）；3) 12 步工作流：选题 → 脚本 → 分镜 → 首帧 → 提示词 → 生成 → 修复 → 剪辑 → 配音 → 字幕 → 封面 → 发布；4) 提示词公式：短公式 = 景别 + 主体 + 动作 + 光 + 运镜 + 声音 + 不要什么；长提示词 9 条写法（主体/动作/场景/镜头/光线/色彩/声音/情绪/负面）；5) 六个可复制模板：一镜到底奇观 / 纪录片空镜 / 产品镜 / 人物表演镜 / 无缝转场蒙太奇 / 白模驱动（部分模板正文在长文配图中，页面文字版未全部包含）；6) 角色一致性：每镜头同一张参考图 + 首尾帧约束；7) 20 个坑：提示词写太满、一个镜头多个运镜、负面词塞进正提示词等；8) 资源：video.alei.dev 收录 1139 条提示词。
+- 什么时候用 / 常见坑：新手从 0 上手 AI 视频时当手册查；Article 全文（浏览器侧已读）。
+
+**适用场景**：AI 视频新手、想系统上手的人。
+
+**怎么用它搞钱**：AI 视频教学 / 新手陪跑（"一篇讲透"是卖点）。
+
+**来源**：Article [@yangleiocx3](https://x.com/yangleiocx3/status/2129571386637136371) · 2026-12-06
+
+### @Moneychin1990 Kling 4.0 语法四区块＋30 秒浪漫喜剧完整示例
+
+**核心提炼**
+- 解决什么问题：Kling 4.0 的提示词语法到底怎么写——四区块结构 + 一条 30 秒完整示例给范本。
+- 干货要点：1) 四区块：[Asset Roles] 明确定义每个 @ 元素的用途与需保留的特征；[Overall Settings] 整体风格、灯光、氛围；[Sequence of Events / Timed Sequence] 以「0-Xs」形式写分镜，每个段落一个主要动作 + 明确镜头运动；[Audio] 声音设计，对话用引号标出；2) 完整示例（30 秒浪漫喜剧，男女主角咖啡馆相遇）：[0-3s] 咖啡馆外景、镜头缓慢推近；[3-10s] 女主角走进咖啡馆、环顾四周；[10-18s] 男主角抬头、两人目光相遇；[18-25s] 两人开始交谈、镜头在两人之间切换；[25-30s] 两人相视而笑、画面定格；3) 作者在回复中确认：Timed Sequence 能防止镜头漂移（camera drift）。
+- 什么时候用 / 常见坑：用 Kling 4.0 写长提示词时套用；与同作者夜景地铁条目不同方法。
+
+**适用场景**：Kling 4.0 用户、剧情短片创作者。
+
+**怎么用它搞钱**：Kling 剧情短片代做 / 提示词教学。
+
+**来源**：[@Moneychin1990](https://x.com/Moneychin1990/status/2129590018733932552) · 2026-12-06
+
+### @shengtang135754 纯沉浸实拍白噪音风景片 5 步工作流：母图锁死＋逐镜英文提示词
+
+**核心提炼**
+- 解决什么问题：治愈白噪音风景片一看就是 AI 壁纸感——五步工作流把"真实现场抓拍感"写进提示词。
+- 干货要点：1) 母图：350–450 词英文写实摄影提示词，锁死光线、色盘、瑕疵；2) 同母图出 6 张分镜首帧；3) 逐镜英文视频提示词（9:16、720p），CAMERA & PHYSICS LOCK：固定三脚架 / 极慢手持 POV，禁快速航拍/穿模，每镜 1–2 个自然微动态；原生环境音，禁配乐/旁白/字幕；4) 30–32 秒剪辑，J/L cut，仅镜头 1 叠加「ALPS · 06:48 AM」0.5–3.0 秒；5) 交付母图 + 6 首帧 + 6 视频 + 完整版；主题示例：《雨后清晨的阿尔卑斯山谷（瑞士劳特布龙嫩质感）》。
+- 什么时候用 / 常见坑：做风景/白噪音/治愈系视频时套用；帖中提到的 6 段完整英文视频提示词未在正文中展开，本次未计入。
+
+**适用场景**：风景、白噪音、治愈系视频创作者。
+
+**怎么用它搞钱**：风景治愈号代运营 / 白噪音视频代做。
+
+**来源**：[@shengtang135754](https://x.com/shengtang135754/status/2129816901144752474) · 2026-12-07
+
+### @Aroong0629 vox-director 一键提示词：加载 skill，全流程自动生成 15 秒纸拼贴科普视频
+
+**核心提炼**
+- 解决什么问题：想做 Vox 风纸拼贴科普视频又不想手写分镜——一句话让 skill 全流程自动生成。
+- 干货要点：1) 提示词原文："加载 vox-director，围绕【你的选题】全流程自动生成一条 15 秒 Vox 风格纸拼贴科普解说视频，包含脚本、拼贴关键帧、动效、字幕并导出 MP4"；2) 背后工具为 Alisa0808/vox-director（3494★ MIT，已单独收录为 GitHub 条目）：一句话选题进、MP4 出，beats.json 驱动六步链（beat map → 风格 bake-off → 拼贴海报关键帧 → 动效 → 旁白 + 音乐 → ffmpeg 组装），另有 A-roll/C-roll/Host 三种模式。
+- 什么时候用 / 常见坑：做科普解说视频时直接复制这句提示词用；需 Atlas Cloud API + 本地 ffmpeg。
+
+**适用场景**：科普解说、Vox 风视频创作者。
+
+**怎么用它搞钱**：Vox 风科普视频代做 / 品牌解说片商单。
+
+**来源**：[@Aroong0629](https://x.com/Aroong0629/status/2129816969876791433) · 2026-12-07
+
+### @paipiange Muse 起始帧逐帧提示词：参考图当第 0 帧，失焦拉到眼睛收尾
+
+**核心提炼**
+- 解决什么问题：Muse 生成的真人感不够实——把参考图当作实际起始帧输入，锁定轮廓、服装、取景、曝光、背景层级和初始焦点。
+- 干货要点：1) 生成 10.00 秒写实横屏人物视频，16:9、2560×1440、60fps，全片 600 帧、首帧编号 0、末帧 599，时间从首帧开始算；2) 同一位年轻东亚女性、同一处黄昏户外场景；3) 焦点设计：从背景清晰、主体严重失焦开始，焦点逐渐拉到眼睛，镜头缓慢接近，最后她低头转向人群背影；4) 风格：写实、细节丰富、色彩自然、镜头运动平稳、无抖动。
+- 什么时候用 / 常见坑：用 Muse 做真人感人物视频时套用；逐帧编号写法是这条的特色。
+
+**适用场景**：Muse 用户、真人感人物视频创作者。
+
+**怎么用它搞钱**：真人感短片商单 / Muse 提示词代做。
+
+**来源**：[@paipiange](https://x.com/paipiange/status/2129816952256467454) · 2026-12-07
+
+### @CHMU369 动漫 Skill 只能固定流程：每镜同一张参考图＋首尾帧约束，负面词别堆
+
+**核心提炼**
+- 解决什么问题：把动漫风格做成 Skill，为什么角色脸还是越跑越偏——三条实测结论。
+- 干货要点：1) Skill 能固定的是流程，不是画面：同一套提示词跑十个分镜，角色脸会慢慢漂，越靠后的镜头越不像第一个人；2) 靠谱做法：每个镜头都带同一张角色参考图加首尾帧约束，Skill 里锁住的是比例、镜头时长和转场，风格词只留三五个；3) 图生视频的模型对负面词基本不认，别在里面堆。
+- 什么时候用 / 常见坑：做动漫风多分镜视频时套用；注意：第三条与部分帖子"写负向提示词"的建议相矛盾，特此注明、供甄别。
+
+**适用场景**：动漫风、多分镜视频创作者。
+
+**怎么用它搞钱**：动漫短片商单 / 角色一致性代做。
+
+**来源**：[@CHMU369](https://x.com/CHMU369/status/2129818136463786428) · 2026-12-07
+
+### @Adam38363368936 Seedance 情侣短剧 15 秒提示词：双主角锁定＋POV 一镜到底
+
+**核心提炼**
+- 解决什么问题：情侣短剧提示词怎么写才不串脸——双主角参考图锁定 + 时间轴 + 禁止清单一次给齐。
+- 干货要点：1) 人物参考：@Image1 锁 22 岁女主角（五官/脸型/发型/身材比例/服装全程一致，青春漂亮、机灵可爱，真实皮肤纹理、自然灵动微表情，避免网红脸），@Image2 锁 24 岁男主角；2) 视频设定：15 秒竖屏 9:16，POV 一镜到底，轻快流行音乐；3) 剧情时间轴：0–3s 女主角镜头前微笑、明亮客厅；3–8s 起身走向窗边、阳光洒脸上；8–12s 回头看向镜头、灿烂笑容；12–15s 轻轻挥手、画面定格；4) 摄影与表演：手持镜头、自然晃动、真实感强；5) 一致性与物理逻辑：五官/服装/发型全程一致、动作自然流畅、符合物理规律；6) 禁止清单：多余手指、面部扭曲、模糊、低质量、文字、水印。
+- 什么时候用 / 常见坑：做情侣短剧、POV 一镜到底时套用；该帖为回复帖。
+
+**适用场景**：情侣短剧、POV 视频创作者。
+
+**怎么用它搞钱**：情侣短剧代做 / Seedance 提示词代写。
+
+**来源**：[@Adam38363368936](https://x.com/Adam38363368936/status/2129927164950950270) · 2026-12-07
+
+### @TanLuAI 一图直出 45 秒城市追逐完整提示词：双阶段服装＋牵引物理＋三维闭环路线
+
+**核心提炼**
+- 解决什么问题：一张角色图直出 45 秒城市追逐短片——故事、双阶段服装、牵引物理、空间拓扑、速度曲线全写进一条提示词。
+- 干货要点：1) 总控：45 秒、16:9 横屏、真人实拍质感、现代都市动作惊悚追逐；前 37 秒冷灰暖光残留、后 8 秒深蓝夜色；2) 故事：中式灰绿古装女子被两名美式制服警察追逐，弓箭牵引登仓库高处、跃上行驶货运列车脱身、暗巷被黑影拖入黑暗，结尾换现代常服在街角咖啡馆喝咖啡，全片不解释来历与动机、只靠空间调度与身体重量推进叙事；3) 双阶段服装连续性：00:00–00:37 古装（灰绿交领外袍 + 墨灰中衣 + 高开衩长袍 + 束脚长裤 + 布面短靴）与 00:40–00:45 现代常服（水洗炭灰连帽夹克 + 藏青毛衣 + 牛仔裤），额间灰青竖纹全程绝对一致；4) 牵引物理：破甲钢簇箭尾连深黑编织牵引索、束腰右侧微型收索绞盘，箭离弦 → 咬合锚点 → 索拉直 → 卷收拉腰胯重心，上升受力点只在腰侧；5) 三维闭环路线：地面街道 → 装卸通道 → 仓库楼顶 → 高架货运列车 → 维护平台 → 金属楼梯 → 服务后巷 → 街角咖啡馆，每处空间转换先用宽景交代方位；6) 速度曲线：00:00–00:06 高速奔跑开场；00:06–00:17 射箭牵引；00:17–00:29 跃上列车为动作高潮；00:29–00:37 后巷突袭；00:37–00:45 节奏沉降、咖啡馆收束；7) 硬性约束：主角长相/身高/体型/服装/动作/神态全程统一，禁额外人物物件、禁抖动变形、禁模糊重影、禁换场景乱切镜；8) 声音：无 BGM，只有环境音与 Foley。
+- 什么时候用 / 常见坑：写长追逐戏、动作短片时套用；作者称此前只有 Seedance 2.5 能扛住这类压力测试，现在 HappyWan 也能做到。
+
+**适用场景**：动作追逐、长片短剧创作者。
+
+**怎么用它搞钱**：动作短片商单 / 长提示词代做（"一图直出 45 秒"是卖点）。
+
+**来源**：[@TanLuAI](https://x.com/TanLuAI/status/2129989577092088258) · 2026-12-08
+### @fuserstudio FLUX.3 Video 提示词指南：镜头简报公式＋定时节拍＋修复表（Article）
+
+**核心提炼**
+- 解决什么问题：FLUX.3 Video 的提示词怎么写——镜头简报公式、定时节拍、首尾帧、声音层、屏幕文字规则、工作流与修复表一次给齐。
+- 干货要点：1) 镜头简报公式：[Camera] shot of [Subject] [Action] in [Environment]. [Details]；2) 定时节拍 5–20 秒；首尾帧（Start/End frames）锁定一致性；3) 对白与声音：对话用引号标出原文，声音层 ≤4 层；4) 屏幕文字规则：文字必须写进提示词，别靠后期叠加；5) 工作流：Draft 草稿（480p）先跑，确认后再跑 Max 1080p；Extend 延长时只改一个变量；6) 修复表：镜头乱冲 → 一个镜头只写一种运镜；人物走样 → 每镜头同一张参考图；声音不对 → 声音单独写；画面多了东西 → 写清"画面里有什么、没有什么"；镜面反射错了 → 写清"镜子里应该出现什么"；文字错了 → 用 Compositor 后期叠加。
+- 什么时候用 / 常见坑：用 FLUX.3 Video 做视频时套用；Article 全文（浏览器侧已读）。
+
+**适用场景**：FLUX.3 Video 用户。
+
+**怎么用它搞钱**：FLUX.3 视频代做 / 提示词教学。
+
+**来源**：Article [@fuserstudio](https://x.com/fuserstudio/status/2130023029971587325) · 2026-12-08
+
+### @kobjas HappyWan 45 秒一镜直出英文手册：六要素公式＋灰盒预演＋藏切点（Article）
+
+**核心提炼**
+- 解决什么问题：HappyWan 一条提示词直出 45 秒的英文版玩法手册——六要素公式 + 四招进阶 + 21 提示词库。
+- 干货要点：1) 六要素公式：One-line pitch（一句话卖点）/ Job for every reference（每个参考图都有分工）/ Timed shot list（按时间轴写分镜）/ Physics（物理）/ Sound（声音）/ Don't list（不要什么清单）；2) 四招进阶：先用灰盒视频做预演（previz grey-box video reference）；一镜到底（one take）；在动作中藏切点（hide cuts in movement）；给镜头一个任务（give the camera a job）；3) 21 提示词库（官方 21 个 + 社区玩法）；4) 价格 $0.05/秒；建议：先跑 10 秒测试版，确认稳了再跑 45 秒。
+- 什么时候用 / 常见坑：用 HappyWan 做长镜头时套用；与 @MannaAGI 中文长文同源（Higgsfield 官方 21 提示词），为独立英文长文，分别计入；Article 全文（浏览器侧已读）。
+
+**适用场景**：HappyWan 用户、长镜头叙事创作者。
+
+**怎么用它搞钱**：HappyWan 长视频代做 / 提示词教学。
+
+**来源**：Article [@kobjas](https://x.com/kobjas/status/2130258573825343539) · 2026-12-08
+
+### @swordBluesy 15 秒竖屏 AI 视频广告五步法：六要素公式＋修复表（Article）
+
+**核心提炼**
+- 解决什么问题：15 秒竖屏 AI 视频广告怎么做才像广告——五步流程 + 六要素公式 + 修复表，三个镜头、每个镜头的提示词都有，生成坏了也知道怎么修。
+- 干货要点：1) 核心公式（六要素）：主体 + 动作 + 场景 + 镜头运动 + 光线 + 情绪；2) 五步：先想好"卖什么感觉"（一句话写清产品、场景、情绪）；把 15 秒拆成 3 个镜头（每个 5 秒、一个镜头只讲一件事）；每个镜头按六要素写提示词、镜头运动只写一种；生成坏了按修复表改、别重写整条提示词；三个镜头拼成 15 秒、加字幕与音乐；3) 修复表：镜头乱冲 → 镜头运动只写一种，别写"推近 + 环绕 + 跟随"；手指乱变 → 动作只写一个，别写"拿起 + 打开 + 倒出"；东西凭空飘进来 → 场景里写清"画面里有什么、没有什么"；人物走样 → 每个镜头都带同一张参考图；声音不对 → 声音单独写，对话用引号标出；4) 模型时长限制：Runway Gen-4.5 单条 2–10 秒；Seedance 2.5 / Wan 3.0 可到 30 秒；5) 示例提示词（咖啡广告）：镜头 1（0–5s）"清晨阳光洒进厨房，一只手缓缓拿起咖啡杯，蒸汽袅袅升起，镜头缓慢推近，暖色调，温馨治愈"；镜头 2（5–10s）"咖啡倒入杯中，拉花缓缓成型，镜头固定机位，特写，暖光"；镜头 3（10–15s）"一家人围坐在餐桌前喝咖啡，笑声阵阵，镜头缓缓拉远，阳光明媚"。
+- 什么时候用 / 常见坑：做竖屏广告、带货短视频时套用；Article 全文已读（翻译自 ImagineArt 12 月 3 日教程）；教程称 Sora 网页版/App 已于 2026 年 4 月 26 日关闭（引述原文，未核实）。
+
+**适用场景**：竖屏广告、带货短视频创作者。
+
+**怎么用它搞钱**：竖屏广告代做 / 带货视频商单（"五步出片、坏了会修"是卖点）。
+
+**来源**：Article [@swordBluesy](https://x.com/swordBluesy/status/2130300342801670651) · 2026-12-08
+
+### @MannaAGI HappyWan 45 秒一镜直出提示词公式：概要→参考绑定→分镜→负向词＋四类翻车实录（Article）
+
+**核心提炼**
+- 解决什么问题：HappyWan 45 秒一镜直出的官方级写法——一条公式 + 三道锁 + 声音公式 + 四类社区翻车实录。
+- 干货要点：1) 官方公式一句话：概要 → 参考绑定 → 整体设定（场景/主体/美学/全局控制）→ 分镜（主体 + 动作 + 镜头 + 声音）→ 负向提示词；超过 15 秒务必按时间轴写成分镜（[0-3s][3-8s] 或 【00:00-00:04】）；2) 参考绑定：图生视频先把图片当作"视觉地基"，主体/场景/道具/画风/光线/运镜各有分工；3) 三道锁：场景 + 角色 + 画风都要锁死，风格一致性从"单张图"升级为"全片视觉系统"；4) 全局控制：写清楚"画面里到底有什么、没有什么、怎么动、怎么拍、怎么听"；5) 声音公式：[音效] + [环境音] + [对话] + [音乐]，对话用引号标出；6) 负向提示词单独写进负向提示词栏，别塞进正提示词；7) 翻车实录：提示词写太满堆砌形容词 → 画面崩坏；参考图没锁死 → 人物走样；环境音写太具体 → 模型"加戏"出违和音效；一个镜头写多个运镜 → 镜头失控；8) 价格：45 秒 720p $2.25（$0.05/秒，Higgsfield 平台），推理约 37 分钟、含排队超 1 小时；15 秒 $0.75、30 秒 $1.50；9) 附 70 参考玩法（官方 21 个 + 社区 49 个）、三套模板（一镜到底奇观 / 纪录片空镜 / 产品镜，模板正文在长文配图中、页面文字版未包含原文）、运镜词库与声音公式。
+- 什么时候用 / 常见坑：用 HappyWan 做 15 秒以上长镜头时套用；长文 + 12-09 08:03 官方公式总结帖合并为一条（同一公式的不同帖子）；Article 全文（浏览器侧已读）。
+
+**适用场景**：HappyWan 用户、长镜头叙事创作者。
+
+**怎么用它搞钱**：HappyWan 长视频代做 / 提示词教学（"45 秒一镜直出"是卖点）。
+
+**来源**：Article [@MannaAGI](https://x.com/MannaAGI/status/2130303146555814359) · 2026-12-08
+
+### @intai1112 雨夜动漫夸张大嘴提示词：滨江步道双人＋对话时脸变超大嘴巴
+
+**核心提炼**
+- 解决什么问题：雨夜动漫"大嘴巴吐舌头" meme 视频的提示词怎么写——一条可直接复制的提示词 + 分段技巧。
+- 干货要点：1) 提示词原文：雨夜滨江步道，黑发蓝眼少年穿灰色连帽外套，橘红长发少女穿白色花边洋装配花朵发饰，城市天际线背景，路灯湿地面反光。对话时脸突然夸张变成超大嘴巴，长粉红舌头伸出，3D 动漫写实风格，电影级光影，细雨，高细节；2) 技巧：按角色动作分段生成更稳；3) 这类视频常见于可灵/即梦/海螺等工具。
+- 什么时候用 / 常见坑：做雨夜动漫 meme 视频时套用；该帖为回复 @grok 的帖子。
+
+**适用场景**：动漫 meme 视频、雨夜场景创作者。
+
+**怎么用它搞钱**：动漫 meme 视频代做 / 账号起号素材。
+
+**来源**：[@intai1112](https://x.com/intai1112/status/2130431388247802016) · 2026-12-09
+
+### @AIPICVIDEO 荷塘团扇舞结构化提示词：道具名＋支点脚写进提示词，动作才稳
+
+**核心提炼**
+- 解决什么问题：团扇舞这类古典舞蹈提示词怎么写才稳——七段式结构化提示词给范本。
+- 干货要点：1) 结构：[Task & style] 竖屏 4:5 舞蹈摄影、柔和诗意宋朝氛围、清晨写实、转身瞬间定格；[Composition & camera] 中景、平视、舞者居中、前景荷塘、背景亭台；[Scene & props] 团扇（tuanshan），中国宫廷舞经典道具；[Character & action] 白衣年轻女子转身中、一脚为支点、一脚抬起、衣袖飘动；[Color & light] 柔和晨光、淡粉与薄荷绿、水面薄雾；[Texture] 真实织物、水波纹、柔焦背景；[Optional negative prompt] No extra fingers, no distorted face, no blurry, no low quality；2) 技巧：道具名 + 支点脚（pivot foot）写进提示词，动作才稳。
+- 什么时候用 / 常见坑：写古典舞、舞蹈视频提示词时套用；同帖下另有一条竹亭古琴回复帖，本次未单独展开。
+
+**适用场景**：古典舞、舞蹈视频创作者。
+
+**怎么用它搞钱**：舞蹈视频代做 / 古典舞短片商单。
+
+**来源**：[@AIPICVIDEO](https://x.com/AIPICVIDEO/status/2130448338353058267) · 2026-12-09
+
+### @QuinnBuild HappyWan 三档实测：15/30/45 秒一镜到底没崩＋无杂音版连续动作提示词
+
+**核心提炼**
+- 解决什么问题：HappyWan 跑 45 秒长镜头到底稳不稳——三档同题实测给结论 + 一条优化后无杂音版提示词。
+- 干货要点：1) 实测：fal.ai 上用自家水豚"噜噜"首帧，同题跑 15、30、45 秒（720p 限时半价 $0.05/秒，共 90 秒实付 $4.5，原价 $9）；2) 画面稳度：连做取橘、侧身倒热茶、剥皮举瓣三段动作，到第 44 秒头顶小橘子、棕短裤和盲盒质感都没变形，桌面果皮与茶杯热气全程保留；3) 免费与耗时坑：网页新号免费额度锁死 5 秒，45 秒必须充值，单条云端推理近 38 分钟、算排队超 1 小时；4) 音轨分化：倒茶水声和撕橘皮声卡点极准，但写集市环境音会混入违和大叔吆喝与结尾过关和弦；5) 优化后无杂音版提示词（首条自回复，配任意自有角色首帧可复用）："Single continuous shot at a warm sunlit wooden fruit stall. First, the character picks up a fresh tangerine from the basket, wipes it gently, and nods toward the camera. Next, turning slightly sideways while keeping all character details stable, it places the fruit down and pours steaming tea from a wooden teapot into a cup. Finally, the camera pushes slightly closer as it peels the tangerine and holds up one segment, with quiet morning breeze, birdsong, pouring tea and peeling sound effects only, no background human shouting or music."；6) 费用明细：15s $0.75（耗时 8m44s）/ 30s $1.50（21m10s）/ 45s $2.25（推理 37m43s，含排队逾 1h）；接口：fal.ai/models/alibaba/happy-wan/image-to-video。
+- 什么时候用 / 常见坑：用 HappyWan 做长镜头叙事时直接冲 720p（半价期），提示词删掉市集人声描述更干净；父帖 + 首条自回复合并为一条。
+
+**适用场景**：HappyWan 用户、长镜头叙事创作者。
+
+**怎么用它搞钱**：HappyWan 长视频代做 / 提示词教学。
+
+**来源**：[@QuinnBuild](https://x.com/QuinnBuild/status/2130451471724425725) · 2026-12-09
+
+### @AdrianPunk115 汽车追逐戏：纯提示词抽卡行不通，白模工程路线才稳
+
+**核心提炼**
+- 解决什么问题：汽车追逐戏是 AI 视频的鬼门关——作者两天亲自下场，对比"纯提示词抽卡"与"3D 白模工程路线"，给一条路线结论。
+- 干货要点：1) 第一轮"硬抽提示词"：走 Antigravity + Gemini + Seedance，提示词写得越细、翻车越离谱，结论是"靠嘴许愿彻底寄了"；2) 第二轮改走 3D 白模工程路线：用 Blender 手搓 3D 白模，把运镜、切镜、防穿模全部写死在代码里，同源白模喂给多个模型重绘，结论是"白模一出，运镜、切镜、防穿模全稳了"；3) 本条为"提示词优化的替代方案"类方法对比——提示词本身不是解法，复杂追逐戏要升级成白模工程。
+- 什么时候用 / 常见坑：追逐戏、复杂运镜反复抽卡失败时，改走白模路线；别在纯提示词上死磕。
+
+**适用场景**：动作追逐、复杂运镜视频创作者。
+
+**怎么用它搞钱**：追逐戏白模代做 / 动作短片商单（"白模工程"是卖点）。
+
+**来源**：[@AdrianPunk115](https://x.com/AdrianPunk115/status/2130452370165322037) · 2026-12-09
+
+### @ProofOfVibe_HQ Roblox 退游动画四件套中文提示词：角色锁死词＋选题公式＋55 秒分镜＋生成提示词
+
+**核心提炼**
+- 解决什么问题：对照 179 万播放竖屏原片《What If Your BEST FRIEND Quit Roblox?》的真实抽帧画面，整理的可直接复制的 4 件套中文提示词（适配 ChatGPT / Claude + 代码动画 / 720p AI 生图与视频流）。
+- 干货要点：1) 模块化 2D 代码风游戏卡通角色与 UI 视觉锁死词：角色 A（黑鸭舌帽、白 T 恤、蓝裤子玩家）与角色 B（黄耳机朋友）各以一张图片为视觉基准，严格锁死面部表情、发型、服装颜色与款式、皮肤颜色、鞋子、配饰；游戏 UI 与场景元素：Roblox 经典游戏界面、血条、对话框、背包栏，红色感叹号、蓝色箭头、黄色星星；风格：2D 卡通、扁平化、色彩鲜艳、线条清晰；2) 选题库公式：围绕"如果你的好朋友突然退游了，你会怎么办？"生成 10 个病毒选题，每个含中英文标题、一句话剧情梗概、情绪爆点、视觉冲击点，标题要短、狠、有冲突感；3) 55 秒短视频分镜提示词：故事改写成 55 秒分镜脚本（9:16、720p、30fps），每个镜头 3–5 秒，含画面描述、角色动作、台词、音效、镜头运动，时间轴：[0-3s] 独自坐电脑前、屏幕"好友已下线"；[3-8s] 震惊起身、手机掉地；[8-15s] 疯狂发消息石沉大海；[15-25s] 回忆一起玩游戏的快乐时光；[25-35s] 制定"挽回计划"；[35-45s] 执行计划、各种搞笑失败；[45-55s] 朋友回来、相视一笑定格；4) 720p 动画生成提示词：按分镜脚本生成 720p、9:16、30fps 的 2D 卡通动画视频，风格锁死后缀为"2D cartoon style, flat design, vibrant colors, clean lines, 9:16 vertical, 720p, 30fps, consistent character design"。
+- 什么时候用 / 常见坑：做 Roblox/游戏题材 2D 卡通动画时整套套用；该帖为回复帖，作者同帖下另附英文版四件套，未单独计入。
+
+**适用场景**：游戏题材、2D 卡通动画创作者。
+
+**怎么用它搞钱**：游戏动画频道代运营 / 四件套提示词包销售。
+
+**来源**：[@ProofOfVibe_HQ](https://x.com/ProofOfVibe_HQ/status/2130454882297757785) · 2026-12-09
+
+### @maxxmalist AI UGC 工厂搭建指南：角色 JSON＋360° 参考图＋锚点包＋单改编辑（Article）
+
+**核心提炼**
+- 解决什么问题：如何打造一个"危险地好"的 AI UGC 工厂——角色一致性、参考图、编辑方法、成本账一次给齐。
+- 干货要点：1) 角色 JSON 提示词：用结构化 JSON 定义角色（面部、发型、服装、配饰、体型、标志性动作），一次定义、全片复用；2) 参考图 360° 技巧：同一角色拍 360° 参考图，正面、侧面、背面各一张，锁定全角度一致性；3) 锚点包（Anchor Pack）：3–4 张锚点图（角色特写、场景、道具、光线），每镜头都带同一套锚点图；4) 多轮单改编辑：每次只改一个变量（只改表情、只改动作），别一次改多个；5) 首帧四点检查：首帧必须检查面部、服装、场景、光线四点，全部通过再生成视频；6) HappyWan 参考模式：15 秒 $0.75、30 秒 $1.50、45 秒 $2.25；7) 定时节拍：每段一个主要动作 + 一个镜头运动，别写多个；8) 排除项放最后：把"不要什么"写在提示词最后单独一行；9) 成本账：10 秒 480p 草稿 $0.50，1080p 成片 $2.00；每天用 Grok Bot 跑循环：早上生成 3 条、下午剪辑、晚上发布。
+- 什么时候用 / 常见坑：批量做 AI UGC、带货口播视频时套用；该帖含作者课程推广（Whop 链接在简介），核心内容为方法，已注明；Article 全文（浏览器侧已读）。
+
+**适用场景**：AI UGC、带货口播视频团队。
+
+**怎么用它搞钱**：AI UGC 代运营 / UGC 工厂搭建咨询（"角色 JSON + 锚点包"是卖点）。
+
+**来源**：Article [@maxxmalist](https://x.com/maxxmalist/status/2130456123563991148) · 2026-12-09
+
+### @joshesye 2D 卡通 30 秒分镜提示词：三张参考图锁人锁景＋照片递送六段戏（评论区）
+
+**核心提炼**
+- 解决什么问题：30 秒二维卡通动画短片的完整提示词——三张参考图分工锁定 + 六段时间轴给范本。
+- 干货要点：1) 总控：30 秒、4:3 横画幅、24fps、二维卡通动画短片；2) 参考图分工：图片 2 锁定男主（脸型、黑色侧分头发、深炭灰长风衣、奶油色马甲），图片 1 锁定女主（深棕短卷发、米白短外套、酒红半裙），图片 3 锁定河畔长椅的结构、颜色与机位；两人初次出现时，外套后背都是干净的纯色；3) 六段时间轴：[0-4s] 两人并肩坐河边长椅、傍晚，男孩把一张照片塞进外套后背口袋（照片上一辆红色汽车在城市长路行驶）；[4-10s] 男孩侧身坐、风吹起外套露出红色汽车图片、女孩微笑；[10-15s] 女孩伸手抚摸口袋、抽出照片；[15-20s] 女孩侧身坐、一手拿照片，男孩掏出两张照片、女孩笑了；[20-25s] 两人交换照片、相视而笑；[25-30s] 夕阳下手牵手走在河边、女孩轻轻回头、镜头缓缓拉远；4) 风格要求：2D 卡通、构图简洁、突出人物动作和表情、固定机位、4:3、24fps，无旁白、无对白、无字幕，配乐为轻柔的吉他弹奏声。
+- 什么时候用 / 常见坑：做 2D 卡通剧情短片时套用；提示词为评论区来源（父帖称"提示词见评论区"）。
+
+**适用场景**：2D 卡通、剧情短片创作者。
+
+**怎么用它搞钱**：2D 卡通短片代做 / 剧情号内容代运营。
+
+**来源**：[@joshesye](https://x.com/joshesye/status/2130458666159472668) · 2026-12-09
+
+### @cfenghub 蒸汽朋克第一人称 13 秒完整提示词：天上有太阳、近处不要人
+
+**核心提炼**
+- 解决什么问题：第一人称漫步蒸汽朋克城市的 13 秒提示词怎么写——一条完整提示词给范本。
+- 干货要点：1) 提示词原文：制作一段带音效的 13 秒精美视频，内容是第一人称视角（就像透过真实摄影机拍摄一样）步行穿过一座蒸汽朋克 + 魔导朋克（Magepunk）风格的城市。需要任何参考时可使用图像参考。画面中绝对不要出现我自己的身体。天上有太阳，近处不要出现人物。所有东西都必须超写实、看起来和现实生活一模一样。模型、光照、运镜、音效、纹理、特效以及每一个细节都要完美。画面要真正令人惊叹、逼真如实景，打造一个美丽而奇幻的场景。禁止使用任何视频或图像生成模型，也禁止调用任何外部现成素材；2) 写法要点：第一人称视角 + "绝对不要出现我自己的身体" + "近处不要出现人物"是防穿帮的关键约束；"天上有太阳"一句话定光源。
+- 什么时候用 / 常见坑：做第一人称漫步、蒸汽朋克城市视频时套用；提示词为评论区来源；该帖正文说明其工作流为 Opus 5.6 + Blender 渲染，并非纯视频模型生成，已注明。
+
+**适用场景**：第一人称漫步、蒸汽朋克题材创作者。
+
+**怎么用它搞钱**：第一人称漫步视频代做 / 蒸汽朋克短片商单。
+
+**来源**：[@cfenghub](https://x.com/cfenghub/status/2130459159636152829) · 2026-12-09
+
+### @TanLuAI 深度视频复刻"灵魂出窍掌"：自制视频提深度图做动作迁移
+
+**核心提炼**
+- 解决什么问题：武侠动作"灵魂出窍"怎么写提示词才不机械——把自制 AI 视频提取为深度视频，用深度视频做动作迁移。
+- 干货要点：1) 用法：把角色卡、深度视频发给 Gemini/GPT 等，告诉大致剧情与注意细节，参考下面的提示词结构修改；2) 提示词结构（约 8 秒）：【视频时长】约 8 秒；【主体】二十岁长发武侠少女，复刻图片中的人物，皮肤细腻无妆感，纯白色长裙，腰带、领口与袖口淡蓝色丝绸收边，乌黑发髻间点缀绣花蕊的白花、别玉簪，眉心淡青色花钿，气质清冷柔美，站姿立于画面中央，裙摆与发丝轻摆；【动作】左掌收身前、右掌缓缓向前推出，掌心涌出淡青色光芒，随后身体变得半透明、灵魂从胸口飘出，半空中的灵魂体完全透明、泛淡青色光辉，飘浮盘坐、睁开眼睛，动作流畅真实、不机械；【场景】白色轻纱庭院，轻纱随风摆动，背景远处竹林与古色建筑，宁静肃穆；【镜头与运镜】中景特写，画面始终锁定人物与灵魂体；【氛围】温柔清风、柔光与淡青色灵魂能量交织；【时间轴】0–1.5s 静立、轻纱飘动；1.5–3.0s 右掌推出、掌心泛光、身体开始透明；3.0–5.0s 灵魂体飘出、悬浮身后泛微光；5.0–7.6s 灵魂体空中盘坐、睁眼，身体与灵魂同时出现；【声音】灵魂出窍瞬间低沉悠远的梵音、若有似无的风声与灵魂轻语，空灵庄严；【约束条件】主角长相/身高/体型/服装/动作/神态严格统一，禁额外人物物件、禁抖动变形、禁模糊重影与光线不自然、禁换场景乱切镜。
+- 什么时候用 / 常见坑：做武侠动作、灵魂出窍类特效时套用；作者称后续会持续更新各种动作、招数的深度视频。
+
+**适用场景**：武侠动作、特效短片创作者。
+
+**怎么用它搞钱**：武侠特效短片商单 / 动作迁移代做（"深度视频复刻"是卖点）。
+
+**来源**：[@TanLuAI](https://x.com/TanLuAI/status/2130463523381936260) · 2026-12-09
+
+### @TongZha58836739 AIGC 样片五步协作流程：参考图反推规范＋负面清单＋反向访谈
+
+**核心提炼**
+- 解决什么问题：心里有个模糊点子，让 AI 出样片总觉得"不对味、很廉价"，却说不清对的应该长什么样，陷入"生成 → 不满意 → 瞎改提示词 → 继续返工"的死循环——五步协作流程破局。
+- 干货要点：1) 参考图反推规范：找一张"就是这个味儿"的参考图，让 AI 反推它的构图、光线、色彩、材质、镜头语言，写成一份"视觉规范"；2) 先死磕 1 张静帧/3 秒切片：别一上来就做长片，先把 1 张静帧或 3 秒切片做到"对味"，再扩展；3) 极端选择题：别问 AI"你觉得怎么样"，直接给两个极端选项让它选（例："要更冷还是更暖？""要更实还是更虚？"）；4) 负面清单替代正面许愿：别只写"要高级感"，直接列"不要什么"（例："不要过度饱和、不要塑料感、不要廉价滤镜"）；5) 让 AI 反向访谈：让 AI 反过来问你 5 个问题，逼你把模糊的想法说清楚；差评只说物理感受（例："太亮了、太糊了、太假了"），别说"不好看"。
+- 什么时候用 / 常见坑：点子模糊、反复返工时套用；该帖为通用 AIGC 方法（含图片/网页/视频），明确提到 3 秒切片与长片，已注明其通用性。
+
+**适用场景**：AIGC 样片、概念验证阶段的创作者。
+
+**怎么用它搞钱**：AIGC 样片代做 / 客户需求澄清咨询（"五步破返工循环"是卖点）。
+
+**来源**：[@TongZha58836739](https://x.com/TongZha58836739/status/2130464556723966387) · 2026-12-09
+
 ## 收录标准
 
 - 来源：X 博主实战分享（原帖 / 评论区 / 引用链）及 GitHub 高星项目
@@ -2092,6 +2560,8 @@
 发现好的提示词优化 prompt / skill，欢迎提 Issue 或 PR（格式见 CONTRIBUTING.md）。
 
 ## 更新日志
+- 2026-12-09：早档新增 36 条（X 28 条：@zuohai 超级英雄人生模拟四件套 12-02／@daodao166888 商业故事版分镜 12-03／@Moneychin1990 Kling 夜景地铁 12-04／@lucky_Beamer Flow 五段式 12-04／@SerJArt7trp 维京 30 秒 12-05／@Adam38363368936 三图舞蹈换装 12-06／@yangleiocx3 保姆级手册 Article 12-06／@Moneychin1990 Kling 四区块 12-06／@shengtang135754 白噪音风景片五步 12-07／@Aroong0629 vox-director 一键提示词 12-07／@paipiange Muse 起始帧 12-07／@CHMU369 Skill 首尾帧约束 12-07／@Adam38363368936 情侣短剧 12-07／@TanLuAI 45 秒城市追逐 12-08／@fuserstudio FLUX.3 指南 Article 12-08／@kobjas HappyWan 英文手册 Article 12-08／@swordBluesy 15 秒广告五步 Article 12-08／@MannaAGI HappyWan 公式 Article＋总结帖合并 12-08／@intai1112 雨夜动漫 12-09／@AIPICVIDEO 团扇舞 12-09／@QuinnBuild HappyWan 三档实测 12-09／@AdrianPunk115 白模 vs 纯提示词 12-09／@ProofOfVibe_HQ Roblox 四件套 12-09／@maxxmalist AI UGC 工厂 Article 12-09／@joshesye 2D 卡通 30 秒 12-09／@cfenghub 蒸汽朋克第一人称 12-09／@TanLuAI 深度视频灵魂出窍 12-09／@TongZha58836739 样片五步 12-09；GitHub 8 个：Alisa0808/vox-director 3494★ MIT、benjiyaya/Minimax-H3-Prompt-AgentSkill 171★ README 自述 MIT、MapleShaw/video2seedance 137★ AGPL-3.0、AtlasCloudAI/awesome-minimax-h3-prompts 80★ README 自述 CC BY 4.0、xianyu110/awesome-minimax-h3-prompts 75★ MIT、penposs/minimax-h3-video-prompt 69★ MIT、lololerigolo60/Minimax-H3-prompt-studio 29★ 暂无 LICENSE、Susanzz101/Susan-AI-Video-Prompt-skill 26★ MIT，star 与更新时间均为当日 GitHub API 实测，README 逐个读过确认干货；28 帖正文与时间戳均经 fxtwitter API 逐条直读核验（#6/#18/#22/#24/#25 五篇 Article 只有标题与预览进 API，全文为浏览器侧已读，已在条内注明）；浏览器报告三处偏差已按 API 原文纠正（@QuinnBuild 自回复实为一条英文连续动作提示词、非中文三幕拆分；@cfenghub 提示词原文为单段 238 字、非浏览器版分节展开；@intai1112 提示词原文为滨江步道双人、非浏览器版黄雨衣女孩）；另纠正一处遗漏（@Adam38363368936 情侣短剧提示词含 @Image2 男主角锁定）；去重／排除：@TraceJie 无状态分镜编译器与 @lbang_2580 apimodels/muse-video-prompts 已在复制爆款库收录、跨库去重不重复计；@Tetriss112 跨模型毛发对比为模型横评、非提示词方法不收；@ramenlovesu 单句技巧过薄不收；@MannaAGI 长文与总结帖同公式合并为一条；19 组关键词×Latest＋3 位作者时间线抽查，登录态正常、全程只读无互动、未遇真人验证；未查完如实注明：8 组中文关键词 11-28 至 12-05 时段未逐组用 since 过滤器完整回溯；刀刀 11-28 历史叙事版、Aimi 竹亭古琴回复帖、Adam 评论区完整制作过程、麦麦提 6 段英文提示词、阿磊/Manna/Fuser 长文配图内模板正文未展开；"提示词模板/即梦提示词/可灵提示词"三组最新搜索基本为噪音；覆盖至约 12-09 09:08，之后新帖不在本次范围；另刷新 27 个老条目 star（linshenkx/prompt-optimizer 42501→43376、dexhunter/seedance2-skill 4581→4659、Hunyuan-PromptEnhancer/PromptEnhancer 3809→3816、songguoxs/seedance-prompt-skill 3031→3058、zhanghao123vip/ai-manju-skills 1041→1133、masonmosen/muse-video-prompt-skill 284→685、rediumvex/ai-video-generator-claude 496→522、rockbenben/img-prompt 375→378、zhouwei713/seedance-prompt 345→349、AtlasCloudAI/awesome-seedance-2.5-prompts-skills 275→282、Rylaispirit/cinematic-video-prompt-skill 208→236、Square-Zero-Labs/video-prompting-skill 199→201、Alisa0808/vibe-creating-skill 168→170、CyberJ0605/cinematic-video-prompt-engineer-skill 155→160、liangdabiao/ecom-video-seedance-prompt 137→142、LunarXuan/video-prompt-reverse 74→113、robonuggets/seedance-skill 112→113、alchaincyf/seedance-skill 71→78、HuyLe82US/awesome-seedance-prompts 73→74、LeoYeAI/seedance-skills 55→68、zhengzhentao86/reverse-video-prompt 63→65、zhouwei713/facial-expression-prompting 47→52、coolxxxx/video-prompt-reverse-engineer 40→47、AuroraBarista/vox-style-ai-video-prompts 27→29、FizzEat/seedance-prompts-zh 25→27、EVZheng-Lab/h3-seedance-prompt 25→26、11Yuxuanyang/seedance-viral-forge 22→23）），共 194 个条目
+
 - 2026-11-26：晚档新增 20 条（X 20 条：@iamzvai 沧海星矛 18:00／@iamzvai 熔金巨剑 19:00／@lgwny0120 负面词 8 组 19:32／@DavidLi36143625 凤凰雏鸟 19:46／@lesbellachlec8 马斯克四视图 20:00／@iamzvai 水晶莲弩 20:00／@KOF97AI pi-H3 服装广告 20:09／@mikigogohi 格斗对比 20:11（提示词评论 20:12）／@xaiwind ComfyUI H3 Article 20:17／@paiven_x Codex 四处把关 Article 20:17／@Lucian 国风打斗 20:31／@Maercihh FPS 战斗 20:38／@qxl970 面部锁定 Article 20:45／@john87445528 养狗口播 20:52／@joshesye 天空 MV 20:54（提示词评论 20:55）／@neo_cn 运镜方法 20:59／@iamzvai 沙漠新月 21:00／@superfang119 钴蓝耳环 21:02（提示词回复 21:02）／@lgwny0120 人像收尾 8 句 21:09／@Zizaiaiai 表情微动作 Article 21:13；20 帖正文与时间戳均经 fxtwitter API 逐条直读核验（lesbellachlec8 与 superfang119 两帖的截断后半段另经 live browser 逐字核验，xaiwind/paiven_x/qxl970/Zizaiaiai 四篇 Article 全文已读）；浏览器报告多处偏差已按 API 原文纠正：@iamzvai《水晶莲弩》与《沙漠新月》分镜各为独立内容、非《熔金巨剑》同款；@mikigogohi 格斗提示词原文为卷发眼镜男 vs 短发背心男七段格斗、无办公室/咖啡情节；@xaiwind Article 讲 ComfyUI 部署（Comfy Cloud 或租云 GPU＋AI 部署），无 MiniMax-API-Nodes、L40 1.3 元/分钟、视频每秒 0.5 元等说法；@paiven_x 四处为布局/角色参考图分工/横屏重构图/多音字漏字（"大长觉"读 jiào），无 90 分钟周期核查、无"睡眠碎片"发音纠正；@qxl970 示例角色为黑泳装纱裙棚拍、三格为全身正面无头/全身背面见头/面部特写，非浅蓝衬衫办公室与"正面/侧面/背面/坐着/站着/走路"六格；@joshesye 七套造型与时间轴以 API 原文为准；@lesbellachlec8 固定镜头连续表演、非"中景开场推近至面部特写"；@lgwny0120 负面词第 8 组为"肩胯不对称"；@Maercihh"0–11s"为原文笔误已注明；@john87445528 为挑逗向"海妖风"风格、已注明边界；12 组关键词×Latest＋18 位作者时间线抽查，登录态正常、全程只读无互动、未遇真人验证；未查完如实注明：关键词 Latest 流 15:00–18:00 段未翻到底、英文 5 词仅组合 OR 搜首屏、组合 OR 作者搜索易被高频回复淹没（@itsSaira_1、@APIfinder_AI、@ReignSwords、@realJustinSoong、@AI_DVD6 未在组合首屏出现，15:00–20:00 段若有提示词帖可能漏查）、since/until 时段切片算子疑似未被解析返回 0 条不能作为无帖证据；排除：@PixelAigc 付费合作帖（#HiggsfieldPartner）、@HongyeMain 提示词未给出、@Super7268 提示词藏站外链接、@myzwilpan 代码＋Blender 无视频提示词、@lgwny0120 绝区零图片提示词非视频、@gimcall 通用 LLM 提示词、@Hugh96Mh 单条短技巧、@Lls03p6TpfzSZ7y 含 muse 邀请码推广、@FootballAnt247 晚报新闻汇总、@MarkBaii 黑五推广、@EnzoLinpro 窗口外；覆盖至约 21:16，之后新帖不在本次范围），共 158 个条目
 
 - 2026-11-26：午档新增 10 条（X 10 条：@li_xiao48563 Veo 太空电梯 POV 单提示词 09:32（完整提示词在 09:33 自回复）／@iamzvai《美式·双晶雷枪》10:00／@iamzvai《银之镰：破！》11:00／@iamzvai《国风·云穹星潮》12:00／@iamzvai《棱镜·星之仗》13:00／@daodao166888 2D 动画导演级元提示词 13:25／@itsSaira_1《拯救最后一名小女孩的骑士》13:54／@iamzvai《幻境图书馆》14:00／@ZHENGJUNTING92 30 秒真人写实惊悚短片 14:55／@iamzvai《国风·鎏金驭墨》15:00；10 帖正文与时间戳均经 fxtwitter API 逐条直读核验，li_xiao48563 自回复另经 live browser 逐字核验；浏览器报告多处偏差已按 API 原文纠正：@li_xiao48563 主帖结尾无"If you can prompt it, you can render it."、自回复时间为 09:33 非约 10:05；@iamzvai《云穹星潮》为 16:9 云巅天桥光鸟群版、《棱镜·星之仗》为白石圣坛星轮权杖版、《幻境图书馆》为 ARRI Alexa 65 虹彩薄膜版、《鎏金驭墨》为非牛顿流体黑墨碎金箔版，浏览器版四条全文均与 API 原文不符；@itsSaira_1 五场情节与 @ZHENGJUNTING92 对白（三句美式英语）及猫体量（非洲象级）均以 API 原文为准，浏览器版为另一版内容；@daodao166888 第⑦条以 API 原文"禁变形/闪烁/服装突变/背景突变/多余动作"为准；14 组关键词×Latest＋15 位作者时间线抽查，登录态正常、全程只读无互动、未遇真人验证；未查完如实注明：关键词 Latest 流在 15:00 后被新帖覆盖、窗口早期主要靠作者时间线与 from:since 搜索覆盖，X 多作者 OR 组合搜索有时只返回部分作者结果（6 位作者另以单作者搜索复核）；排除：@MeenakshiYACS Kling 提示词含 affiliate 链接与 #WizstarPartner、@_chinaflow 称提示词在评论区但无人提供、@liliynz1 Loupe 论文介绍无完整提示词、@BiliCZX233 提示词主体在飞书外链、@spb_musketeer 3500 词提示词回复无独立完整提示词；@john87445528 MAGI-2 新成片 09:16 比窗口起点早 3 分钟未收），共 138 个条目
